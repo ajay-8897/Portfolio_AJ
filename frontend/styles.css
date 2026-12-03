@@ -77,6 +77,10 @@ h1, h2, h3, p { margin-top: 0; }
 .about-copy .lead { margin-bottom: 16px; color: #26364d; font-family: var(--serif); font-size: 23px; font-weight: 600; letter-spacing: -.04em; line-height: 1.45; }
 .about-copy > p:not(.lead) { margin-bottom: 15px; color: var(--muted); font-size: 13px; line-height: 1.9; }
 .resume-link { display: inline-block; margin-top: 9px; padding-bottom: 5px; border-bottom: 1px solid #b5c5d6; }
+.resume-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
+.resume-viewer { display: block; width: 100%; height: min(82vh, 1050px); min-height: 520px; border: 1px solid var(--line); background: white; }
+.resume-viewer p { padding: 24px; color: var(--muted); }
+.resume-viewer a { color: var(--blue); text-decoration: underline; }
 .impact-card { padding: 28px 32px 22px; background: #eef2f6; }
 .impact-card > .eyebrow { margin-bottom: 16px; color: #77869a; font-size: 9px; }
 .impact-row { display: flex; min-height: 89px; align-items: center; gap: 20px; border-bottom: 1px solid #dfe6ee; }
@@ -338,6 +342,8 @@ h1, h2, h3, p { margin-top: 0; }
   .section { margin-right: 7%; margin-left: 7%; padding-top: 74px; padding-bottom: 74px; }
   .section-heading { margin-bottom: 30px; }
   .section-heading h2, .skills-intro h2 { font-size: 38px; }
+  .resume-heading { align-items: flex-start; flex-direction: column; }
+  .resume-viewer { height: min(72vh, 800px); min-height: 440px; }
   .about-grid { grid-template-columns: 1fr; gap: 30px; }
   .about-copy .lead { font-size: 21px; }
   .impact-row { min-height: 78px; }
